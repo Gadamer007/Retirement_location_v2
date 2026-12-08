@@ -277,7 +277,8 @@ else:
     )
 
 
-    st.plotly_chart(fig, use_container_width=True)
+    #st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, use_container_width=True, theme=None)
 
     # ℹ️ NEW (Oct 2026): how to read the numbers
     st.caption(
@@ -359,7 +360,8 @@ with map_container:
 )
 
 # ✅ Ensure zoom/pan functions are inside the dark area of the map
-st.plotly_chart(fig_map, use_container_width=True, config={
+#st.plotly_chart(fig_map, use_container_width=True, config={
+st.plotly_chart(fig_map, use_container_width=True, theme=None, config={
     "displayModeBar": True, 
     "modeBarButtonsToAdd": ["zoom2d", "pan2d", "resetScale2d"],  
     "displaylogo": False
