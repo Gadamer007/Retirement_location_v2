@@ -248,6 +248,7 @@ else:
     
     # ✅ Bubble size reduction and text over bubbles
     fig.update_traces(marker=dict(size=8), textposition="top center",
+                      textfont=dict(color="rgba(255, 255, 255, 0.55)"),
                       hovertemplate="%{customdata[0]}<extra></extra>")
     
     # ✅ Dark background and gridline styling
